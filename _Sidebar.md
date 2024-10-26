@@ -14,7 +14,7 @@
   - [平台设置]
     - [平台CPU模式切换](CPU_Mode_Switch)
     - [平台核心切换](Platform_Core_Switch)
-    - [平台遮罩切换](Platform Overlay Switch)
+    - [平台遮罩切换](Overlay_Directory_Management)
   - [游戏单独设置]
     - [单独游戏CPU模式切换](CPU_Mode_Switch)
     - [单独游戏核心切换](Platform_Core_Switch)
