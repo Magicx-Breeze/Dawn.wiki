@@ -1,7 +1,7 @@
 # 目录
 
 - [首页](Dawn_Home)
-- [操控](Control)
+- [操控]
   - [默认操控](Default_Control)
   - [重新定义操控](Redefining Control)
 - [全局设置](Global Settings)
