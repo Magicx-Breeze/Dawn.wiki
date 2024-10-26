@@ -8,7 +8,7 @@
     - [主题颜色设置](Theme_Color_Settings)
     - [平台壁纸](Platform_Wallpaper)
     - [CPU模式切换](CPU_Mode_Switch)
-    - [SCREENSCRAPER管理](SCREENSCRAPER Management)
+    - [SCREENSCRAPER管理](SCREENSCRAPER_Management)
     - [遮罩目录管理](Overlay Directory Management)
     - [游戏目录管理](Game Directory Management)
   - [平台设置]
