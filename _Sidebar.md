@@ -22,7 +22,7 @@
   - [添加游戏](Add_Game)
   - [针对开发者/高级设置]
     - [增加主题颜色](Theme_Color_Settings)
-    - [增加遮罩](Add Overlay)
+    - [增加遮罩](Overlay_Directory_Management)
     - [增加平台](Add Platform)
     - [增加独立模拟器](Add Standalone Emulator)
     - [增加RetroArch核心](Add RetroArch Core)
