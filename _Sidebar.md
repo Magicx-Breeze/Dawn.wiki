@@ -4,23 +4,23 @@
 - [操控]
   - [默认操控](Default_Control)
   - [重新定义操控](Redefining Control)
-- [全局设置](Global Settings)
+- [全局设置]
   - [主题颜色设置](Theme_Color_Settings)
   - [平台壁纸](Platform Wallpaper)
   - [CPU模式切换](CPU Mode Switch)
   - [SCREENSCRAPER管理](SCREENSCRAPER Management)
   - [遮罩目录管理](Overlay Directory Management)
   - [游戏目录管理](Game Directory Management)
-- [平台设置](Platform Settings)
+- [平台设置]
   - [平台CPU模式切换](Platform CPU Mode Switch)
   - [平台核心切换](Platform Core Switch)
   - [平台遮罩切换](Platform Overlay Switch)
-- [游戏单独设置](Game Specific Settings)
+- [游戏单独设置]
   - [单独游戏CPU模式切换](Individual Game CPU Mode Switch)
   - [单独游戏核心切换](Individual Game Core Switch)
   - [单独游戏屏幕方向切换](Individual Game Screen Orientation Switch)
 - [添加游戏](Add Game)
-- [针对开发者/高级设置](Developer/Advanced Settings)
+- [针对开发者/高级设置]
   - [增加主题颜色](Add Theme Color)
   - [增加遮罩](Add Overlay)
   - [增加平台](Add Platform)
