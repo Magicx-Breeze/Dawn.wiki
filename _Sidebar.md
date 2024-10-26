@@ -13,11 +13,11 @@
     - [游戏目录管理](Game_Directory_Management)
   - [平台设置]
     - [平台CPU模式切换](CPU_Mode_Switch)
-    - [平台核心切换](Platform Core Switch)
+    - [平台核心切换](Platform_Core_Switch)
     - [平台遮罩切换](Platform Overlay Switch)
   - [游戏单独设置]
     - [单独游戏CPU模式切换](CPU_Mode_Switch)
-    - [单独游戏核心切换](Individual Game Core Switch)
+    - [单独游戏核心切换](Platform_Core_Switch)
     - [单独游戏屏幕方向切换](Individual Game Screen Orientation Switch)
   - [添加游戏](Add Game)
   - [针对开发者/高级设置]
