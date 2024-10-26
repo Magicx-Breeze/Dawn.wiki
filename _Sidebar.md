@@ -1,5 +1,4 @@
-- [首页](Home)
-- [文档](Docs)
-  - [安装指南](Docs/Installation)
-  - [使用手册](Docs/User_Manual)
-- [贡献](Contributing)
+# 目录
+
+- [English](Home_en)
+- [中文](Home_zh)
