@@ -76,5 +76,5 @@
     "path_list_text": "#FF000000",
     "path_list_btn_bg": "#B3000000",
     "path_list_btn_select_bg": "#FFED9100"
-  },
+  }
 }
