@@ -1,9 +1,9 @@
-Dawn defaults the initial keys for you, and you can redefine them later.
+Dawn 为您默认初始键，您可以稍后重新定义它们
 ***
-Button A = Select<br>
-Button B = return<br>
-Button L1 = switch to the previous platform<br>
-Button R1 = switch to next platform<br>
-Button L2 = Toggle next top navigation<br>
-Button R2 = Toggle next top navigation<br>
-Button Start = Search<br>
+按键A = 选择<br>
+按键B = 返回<br>
+按键L1 = 切换到上一个平台<br>
+按键R1 = 切换到下一个平台<br>
+按键L2 = 切换到上一个顶部导航<br>
+按键R2 = 切换到下一个顶部导航<br>
+按键Start = 呼出搜索框<br>
