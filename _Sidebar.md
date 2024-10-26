@@ -1,6 +1,6 @@
 # 目录
 
-- [首页](Dawn Home)
+- [首页](Dawn_Home)
 - [操控](Control)
   - [默认操控](Default Control)
   - [重新定义操控](Redefining Control)
