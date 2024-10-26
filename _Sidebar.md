@@ -10,7 +10,7 @@
     - [CPU模式切换](CPU_Mode_Switch)
     - [SCREENSCRAPER管理](SCREENSCRAPER_Management)
     - [遮罩目录管理](Overlay_Directory_Management)
-    - [游戏目录管理](Game Directory Management)
+    - [游戏目录管理](Game_Directory_Management)
   - [平台设置]
     - [平台CPU模式切换](CPU_Mode_Switch)
     - [平台核心切换](Platform Core Switch)
