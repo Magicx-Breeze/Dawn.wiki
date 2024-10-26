@@ -19,7 +19,7 @@
     - [单独游戏CPU模式切换](CPU_Mode_Switch)
     - [单独游戏核心切换](Platform_Core_Switch)
     - [单独游戏屏幕方向切换](Individual_Game_Screen_Orientation_Switch)
-  - [添加游戏](Add Game)
+  - [添加游戏](Add_Game)
   - [针对开发者/高级设置]
     - [增加主题颜色](Add Theme Color)
     - [增加遮罩](Add Overlay)
