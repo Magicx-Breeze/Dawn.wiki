@@ -6,7 +6,7 @@
     - [重新定义操控](Redefining Control)
   - [全局设置]
     - [主题颜色设置](Theme_Color_Settings)
-    - [平台壁纸](Platform Wallpaper)
+    - [平台壁纸](Platform_Wallpaper)
     - [CPU模式切换](CPU Mode Switch)
     - [SCREENSCRAPER管理](SCREENSCRAPER Management)
     - [遮罩目录管理](Overlay Directory Management)
