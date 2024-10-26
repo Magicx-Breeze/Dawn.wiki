@@ -5,7 +5,7 @@
   - [默认操控](Default_Control)
   - [重新定义操控](Redefining Control)
 - [全局设置](Global Settings)
-  - [主题颜色设置](Theme Color Settings)
+  - [主题颜色设置](Theme_Color_Settings)
   - [平台壁纸](Platform Wallpaper)
   - [CPU模式切换](CPU Mode Switch)
   - [SCREENSCRAPER管理](SCREENSCRAPER Management)
