@@ -4,7 +4,7 @@
   - [Home](Dawn_Home)
   - [Control]
     - [Default Control](Default_Control_EN)
-    - [重新定义操控](Redefining_Control_EN)
+    - [Redefining Control](Redefining_Control_EN)
   - [Global settings]
     - [Theme color settings](Theme_Color_Settings_EN)
     - [Platform wallpaper](Platform_Wallpaper_EN)
