@@ -24,6 +24,6 @@
     - [增加主题颜色](Theme_Color_Settings)
     - [增加遮罩](Overlay_Directory_Management)
     - [增加平台](Add_Platform)
-    - [增加独立模拟器](Add Standalone Emulator)
+    - [增加独立模拟器](Add_Standalone_Emulator)
     - [增加RetroArch核心](Add RetroArch Core)
     - [增加壁纸目录](Add Wallpaper Directory)
