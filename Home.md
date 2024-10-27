@@ -5,7 +5,7 @@ Dawn wiki, here are some instructions that I hope will be helpful to you.
   - [Home](Dawn_Home)
   - [Control]
     - [Default Control](Default_Control_EN)
-    - [重新定义操控](Redefining_Control_EN)
+    - [Redefining Control](Redefining_Control_EN)
   - [Global settings]
     - [Theme color settings](Theme_Color_Settings_EN)
     - [Platform wallpaper](Platform_Wallpaper_EN)
@@ -34,7 +34,7 @@ Dawn wiki, here are some instructions that I hope will be helpful to you.
   - [首页](Dawn_Home)
   - [操控]
     - [默认操控](Default_Control)
-    - [重新定义操控](Redefining Control)
+    - [重新定义操控](Redefining_Control)
   - [全局设置]
     - [主题颜色设置](Theme_Color_Settings)
     - [平台壁纸](Platform_Wallpaper)
