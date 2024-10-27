@@ -1,32 +1,4 @@
-# 目录
-- [中文]
-  - [首页](Dawn_Home)
-  - [操控]
-    - [默认操控](Default_Control)
-    - [重新定义操控](Redefining Control)
-  - [全局设置]
-    - [主题颜色设置](Theme_Color_Settings)
-    - [平台壁纸](Platform_Wallpaper)
-    - [CPU模式切换](CPU_Mode_Switch)
-    - [SCREENSCRAPER管理](SCREENSCRAPER_Management)
-    - [遮罩目录管理](Overlay_Directory_Management)
-    - [游戏目录管理](Game_Directory_Management)
-  - [平台设置]
-    - [平台CPU模式切换](CPU_Mode_Switch)
-    - [平台核心切换](Platform_Core_Switch)
-    - [平台遮罩切换](Overlay_Directory_Management)
-  - [游戏单独设置]
-    - [单独游戏CPU模式切换](CPU_Mode_Switch)
-    - [单独游戏核心切换](Platform_Core_Switch)
-    - [单独游戏屏幕方向切换](Individual_Game_Screen_Orientation_Switch)
-  - [添加游戏](Add_Game)
-  - [针对开发者/高级设置]
-    - [增加主题颜色](Theme_Color_Settings)
-    - [增加遮罩](Overlay_Directory_Management)
-    - [增加平台](Add_Platform)
-    - [增加独立模拟器](Add_Standalone_Emulator)
-    - [增加RetroArch核心](Add_RetroArch_Core)
-    - [增加壁纸目录](Platform_Wallpaper)
+# Table of Contents / 目录
 
 - [En]
   - [Home](Dawn_Home)
@@ -56,3 +28,32 @@
     - [Add standalone emulator](Add_Standalone_Emulator_EN)
     - [Add RetroArch core](Add_RetroArch_Core_EN)
     - [Add wallpaper directory](Platform_Wallpaper_EN)
+
+- [中文]
+  - [首页](Dawn_Home)
+  - [操控]
+    - [默认操控](Default_Control)
+    - [重新定义操控](Redefining Control)
+  - [全局设置]
+    - [主题颜色设置](Theme_Color_Settings)
+    - [平台壁纸](Platform_Wallpaper)
+    - [CPU模式切换](CPU_Mode_Switch)
+    - [SCREENSCRAPER管理](SCREENSCRAPER_Management)
+    - [遮罩目录管理](Overlay_Directory_Management)
+    - [游戏目录管理](Game_Directory_Management)
+  - [平台设置]
+    - [平台CPU模式切换](CPU_Mode_Switch)
+    - [平台核心切换](Platform_Core_Switch)
+    - [平台遮罩切换](Overlay_Directory_Management)
+  - [游戏单独设置]
+    - [单独游戏CPU模式切换](CPU_Mode_Switch)
+    - [单独游戏核心切换](Platform_Core_Switch)
+    - [单独游戏屏幕方向切换](Individual_Game_Screen_Orientation_Switch)
+  - [添加游戏](Add_Game)
+  - [针对开发者/高级设置]
+    - [增加主题颜色](Theme_Color_Settings)
+    - [增加遮罩](Overlay_Directory_Management)
+    - [增加平台](Add_Platform)
+    - [增加独立模拟器](Add_Standalone_Emulator)
+    - [增加RetroArch核心](Add_RetroArch_Core)
+    - [增加壁纸目录](Platform_Wallpaper)
