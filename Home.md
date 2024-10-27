@@ -1,4 +1,4 @@
-Welcome to the Dawn wiki!
+Dawn的维基,以下是一些说明希望对你有所帮助.
 
 # 目录
 - [中文]
@@ -23,9 +23,9 @@ Welcome to the Dawn wiki!
     - [单独游戏屏幕方向切换](Individual_Game_Screen_Orientation_Switch)
   - [添加游戏](Add_Game)
   - [针对开发者/高级设置]
-    - [增加主题颜色](Add Theme Color)
-    - [增加遮罩](Add Overlay)
-    - [增加平台](Add Platform)
-    - [增加独立模拟器](Add Standalone Emulator)
-    - [增加RetroArch核心](Add RetroArch Core)
-    - [增加壁纸目录](Add Wallpaper Directory)
+    - [增加主题颜色](Theme_Color_Settings)
+    - [增加遮罩](Overlay_Directory_Management)
+    - [增加平台](Add_Platform)
+    - [增加独立模拟器](Add_Standalone_Emulator)
+    - [增加RetroArch核心](Add_RetroArch_Core)
+    - [增加壁纸目录](Platform_Wallpaper)
