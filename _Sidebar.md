@@ -31,7 +31,7 @@
 - [En]
   - [首页](Dawn_Home)
   - [操控]
-    - [默认操控](Default_Control)
+    - [Default Control](Default_Control_EN)
     - [重新定义操控](Redefining Control)
   - [全局设置]
     - [主题颜色设置](Theme_Color_Settings)
