@@ -1,6 +1,35 @@
 Dawn的维基,以下是一些说明希望对你有所帮助.
 
-# 目录
+# Table of Contents / 目录
+- [En]
+  - [Home](Dawn_Home)
+  - [Control]
+    - [Default Control](Default_Control_EN)
+    - [重新定义操控](Redefining_Control_EN)
+  - [Global settings]
+    - [Theme color settings](Theme_Color_Settings_EN)
+    - [Platform wallpaper](Platform_Wallpaper_EN)
+    - [CPU mode switch](CPU_Mode_Switch_EN)
+    - [SCREENSCRAPER Management](SCREENSCRAPER_Management_EN)
+    - [Overlay directory management](Overlay_Directory_Management_EN)
+    - [Game library directory management](Game_Directory_Management_EN)
+  - [Platform settings]
+    - [Platform CPU mode switching](CPU_Mode_Switch_EN)
+    - [Platform core switching](Platform_Core_Switch_EN)
+    - [Platform overlay switching](Overlay_Directory_Management_EN)
+  - [Game settings individually]
+    - [individual game CPU mode switching](CPU_Mode_Switch_EN)
+    - [Individual game core switching](Platform_Core_Switch_EN)
+    - [Individual game screen orientation switching](Individual_Game_Screen_Orientation_Switch_EN)
+  - [add game](Add_Game_EN)
+  - [For developers/advanced settings]
+    - [Add theme color](Theme_Color_Settings_EN)
+    - [Add overlay](Overlay_Directory_Management_EN)
+    - [Add platform](Add_Platform_EN)
+    - [Add standalone emulator](Add_Standalone_Emulator_EN)
+    - [Add RetroArch core](Add_RetroArch_Core_EN)
+    - [Add wallpaper directory](Platform_Wallpaper_EN)
+
 - [中文]
   - [首页](Dawn_Home)
   - [操控]
