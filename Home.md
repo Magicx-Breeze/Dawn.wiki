@@ -1,4 +1,4 @@
-Dawn的维基,以下是一些说明希望对你有所帮助.
+Dawn wiki, here are some instructions that I hope will be helpful to you.
 
 # Table of Contents / 目录
 - [En]
