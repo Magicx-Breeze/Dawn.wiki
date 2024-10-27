@@ -1,4 +1,4 @@
-在Dwan中,想要添加支持的独立模拟器,你需要做到两件事情.
+在Dawn中,想要添加支持的独立模拟器,你需要做到两件事情.
 ***
 首先确保设备使用Type-C链接到PC，在 我的电脑-QUAD-CORE A133 aw4->内部储存空间->Android->data->magic.mini.m->file->Config->json->EmulatorConfig.json<br><br>
 1、在 EmulatorConfig.json 文件中,编辑对应的平台,在 "sa_core"字段中,添加独立模拟器名称,例如 ppsspp-sa<br><br>
