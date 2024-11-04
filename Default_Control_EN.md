@@ -2,7 +2,7 @@
 
 Dawn provides you with default initial keys, which you can redefine later.
 
-## Key Bindings
+## Dawn Key Bindings
 
 - **Key A** = Select  
 - **Key B** = Back  
