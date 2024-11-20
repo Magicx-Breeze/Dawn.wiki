@@ -33,8 +33,6 @@ Dawn wiki, here are some instructions that I hope will be helpful to you.
 - [中文]
   - [首页](Dawn_Home)
   - [用户疑问/常见问题]
-    - [模拟器构建组成](Emulator_build_composition)
-    - [常用操作](Common operations)
     - [烧录教程](Burning tutorial)
   - [操控]
     - [默认操控](Default_Control)
