@@ -19,14 +19,14 @@ Dawn is your default initial key setup, which you can redefine later.
 - **Long press R3 (right joystick click)** = Open/close virtual mouse  
 - **Button G + Button L2** = Open the app manager  
 - **Button G + Button R2** = Open the top menu navigation  
-- **Button Select + Button Volume+** = Brightness+  (V2 stock firmware support)
-- **Button Select + Button Volume-** = Brightness-  (V2 stock firmware support)
+- V2 stock firmware support **Button Select + Button Volume+** = Brightness+  
+- V2 stock firmware support **Button Select + Button Volume-** = Brightness-  
 
 ### When Virtual Mouse Mode is Active
 
 - **L3 (left joystick click)** = Confirm/Select  
-- **R3 (right joystick click)** = Confirm/Select  (V2 stock firmware support)
-- **Button A** = Confirm/Select  (V2 stock firmware support)
+- V2 stock firmware support **R3 (right joystick click)** = Confirm/Select  
+- V2 stock firmware support **Button A** = Confirm/Select 
 - **Any other button** = Close the virtual mouse  
 
 ### When in App Manager Mode
